@@ -27,7 +27,9 @@ Thumbs.db
 *.log
 
 # Allure and test results
-/allure-results/
+allure-results/
+allure-report/
+.allure/
 
 # Java build artifacts
 *.class
@@ -46,3 +48,4 @@ config.properties
 # IDE specific
 *.idea/
 *.vscode/
+
