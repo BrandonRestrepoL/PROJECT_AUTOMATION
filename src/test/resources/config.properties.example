@@ -1,0 +1,12 @@
+environments.target.url=https://www.bon-bonite.com/
+
+# Test Data for user registration
+test.id=1005293456
+test.firstname=Test
+test.lastname=QA
+test.email=vahapa7780@ifcoat.com
+test.password=123456789
+
+# Test data for edit user information
+test.duplicate.email=demom54340@doreact.com
+test.new.name=Test Edit
